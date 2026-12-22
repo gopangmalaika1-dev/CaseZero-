@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CASEZERO: Detective Files</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="stage"></div>
+<div id="vignette"></div>
+
+<!-- MAIN MENU -->
+<section class="screen active" id="screen-menu">
+  <h1 class="logo">CASEZERO</h1>
+  <p class="tagline">Every clue has a story. Every secret leaves a trace.</p>
+  <nav class="menu">
+    <button class="btn primary" data-action="start">Start Investigation</button>
+    <button class="btn" data-action="continue" id="btn-continue">Continue Investigation</button>
+    <button class="btn" data-action="files">Case Files</button>
+    <button class="btn" data-action="profile">Detective Profile</button>
+    <button class="btn" data-action="settings">Settings</button>
+  </nav>
+  <p class="hint" id="audio-hint">Click anywhere to enable sound.</p>
+</section>
+
+<!-- CASE BRIEFING -->
+<section class="screen panel-screen" id="screen-briefing">
+  <article class="dossier">
+    <header>
+      <span class="stamp">CONFIDENTIAL</span>
+      <h2>Case 001: The Midnight Manor</h2>
+    </header>
+    <p>A storm cuts the Blackwood estate off from the road. By midnight, Alexander Blackwood, a wealthy businessman, is found dead in a mansion that was locked from the inside.</p>
+    <p>Five people were under that roof. Each of them has something to hide, and the official medical report does not sit right with the local police.</p>
+    <h3>Your objectives</h3>
+    <ul>
+      <li>Reach the mansion and enter through the main door.</li>
+      <li>Search the rooms for evidence.</li>
+      <li>Interview all five people present.</li>
+      <li>Prove who did it, and how.</li>
+    </ul>
+    <div class="row">
+      <button class="btn primary" data-action="begin">Begin investigation</button>
+      <button class="btn" data-action="back">Back to menu</button>
+    </div>
+  </article>
+</section>
+
+<!-- CASE FILES -->
+<section class="screen panel-screen" id="screen-files">
+  <article class="dossier wide">
+    <header><h2>Case Files</h2></header>
+    <div class="cards" id="case-list"></div>
+    <div class="row"><button class="btn" data-action="back">Back to menu</button></div>
+  </article>
+</section>
+
+<!-- DETECTIVE PROFILE -->
+<section class="screen panel-screen" id="screen-profile">
+  <article class="dossier">
+    <header><h2>Detective Profile</h2></header>
+    <dl class="stats" id="profile-stats"></dl>
+    <div class="row"><button class="btn" data-action="back">Back to menu</button></div>
+  </article>
+</section>
+
+<!-- SETTINGS -->
+<section class="screen panel-screen" id="screen-settings">
+  <article class="dossier">
+    <header><h2>Settings</h2></header>
+    <label class="field">Music volume <input type="range" id="set-music" min="0" max="1" step="0.05"></label>
+    <label class="field">Sound effects volume <input type="range" id="set-sfx" min="0" max="1" step="0.05"></label>
+    <label class="field">Mouse sensitivity <input type="range" id="set-sens" min="0.4" max="2" step="0.1"></label>
+    <label class="field">Graphics quality
+      <select id="set-quality">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+    </label>
+    <label class="field check"><input type="checkbox" id="set-mute"> Mute all audio</label>
+    <div class="row">
+      <button class="btn danger" id="btn-reset">Reset progress</button>
+      <button class="btn" data-action="back">Back to menu</button>
+    </div>
+  </article>
+</section>
+
+<!-- PHASE 2: fade + HUD -->
+<div id="fade"></div>
+<div id="hud" class="hidden">
+  <div id="hud-loc"></div>
+  <div id="hud-msg"></div>
+  <button class="btn hidden" id="hud-prompt"></button>
+  <button class="btn" id="hud-exit">Exit to menu</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+<script src="phase3.js"></script>
+<script src="keyguard.js"></script>
+<script src="phase4.js"></script>
+<script src="phase5.js"></script>
+<script src="phase6.js"></script>
+<script src="phase7.js"></script>
+<script src="phase8.js"></script>
+<script src="phase9.js"></script>
+<script src="phase.10.js"></script>
+<script src="caseworld.js"></script>
+<script src="Caseart.js"></script>
+<script src="case002.js"></script>
+<script src="case002b.js"></script>
+<script src="casemenu.js"></script>
+<script src="Trainworld.js"></script>
+<script src="casengine.js"></script>
+<script src="case003.js"></script>
+<script src="case004.js"></script>
+   <script src="caseboard.js"></script>
+   <script src="caseboard.js"></script>
+   <script src="Case005.js"></script>
+      
+</body>
+</html>
